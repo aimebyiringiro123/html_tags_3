@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+<body>
+    <form action="#" method="post" enctype="multipart/form-data">
+        <label for="username">username: </label>
+        <input type="username" id="username" placeholder="spongebob12" minlength="6" maxlength="15"><br>
+
+        <label for="password">password: </label>
+        <input type="password" id="password"><br>
+
+        <label for="email">email: </label>
+        <input type="email" id="email" placeholder="email@gmail.com"><br>
+
+        <label for="phone">phone #: </label>
+        <input type="tel" id="phone" placeholder="078-123-4567" pattern="[0-9]{3}-[0-9{3}-[0-9]{4}]"><br>
+
+        <label for="bday">birthday: </label>
+        <input type="date" id="bday"> <br>
+
+        <label for="quantity">quantity: </label>
+        <input type="number" id="quanity"><br>
+
+        <label for="title">title: </label>
+
+        <label for="Mr">Mr</label>
+        <input type="radio" id="Mr" name="title" value="Mrs">
+
+        <label for="Mrs">Mrs</label>
+        <input type="radio" id="Mrs" name="title" value="Mrs">
+
+        <label for="phD">phD</label>
+        <input type="radio" id="phD" name="title" value="phD"><br>
+
+        <label for="payment">payment: </label>
+        <select id="payment">
+            <option value="mtn">mtn</option>
+            <option value="Airtel">Airtel</option>
+            <option value="visa">visa</option>
+        </select><br>
+
+        <label for="subscribe">subscribe: </label>
+        <input type="checkbox" id="subscribe"><br>
+
+        <label for="comment">comment: </label>
+        <textarea id="comment" rows="3" cols="25"></textarea><br>
+
+        <label for="file">File: </label>
+        <input type="file" id="file" ><br>
+
+
+<br>
+        <input type="submit"><br>
+        <input type="reset"><br>
+
+
+    </form>
+
+    
+</body>
+</html>
